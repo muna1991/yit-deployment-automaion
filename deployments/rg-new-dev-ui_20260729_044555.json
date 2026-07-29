@@ -1,0 +1,16 @@
+{
+    "subscription": "YIT Managed Sandbox 01",
+    "resourceGroupName": "rg-new-dev-ui",
+    "location": "westeurope",
+    "tags": {
+        "ApplicationName": "Hr data",
+        "ApplicationSupportVendor": "techm",
+        "CostCenter": "0",
+        "CriticalityLevel": "4 - Standard",
+        "Description": "",
+        "Environment": "Dev",
+        "PlatformSupportVendor": "Techm",
+        "Responsible": "muunamahapatra7657@gmail.com",
+        "SysId": "0000000"
+    }
+}
